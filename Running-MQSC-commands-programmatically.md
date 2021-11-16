@@ -1,1 +1,1 @@
-Welcome to the ChickenBanana.IbmMqClientTools wiki!
+Use the `ScriptExecutor` class to run the generated scripts for the `scriptbuilder`
