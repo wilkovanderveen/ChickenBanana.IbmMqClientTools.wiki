@@ -2,6 +2,8 @@ Use the `ScriptExecutor` class to run the generated scripts for the `MqscScriptb
 
 Example:
 
+First build the script using the scriptbuilder:
+
 ```csharp
 var scriptBuilder = new MqscScriptBuilder("QM1");
     scriptBuilder.AddClientConnectionChannel("DemoChannel", "DEV1")
@@ -12,6 +14,8 @@ var scriptBuilder = new MqscScriptBuilder("QM1");
 
 var script = scriptBuilder.Build();
 ```
+
+Then use the script executor to execute the script:
 
 ```csharp
 
