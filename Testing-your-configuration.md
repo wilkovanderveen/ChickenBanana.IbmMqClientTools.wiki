@@ -3,5 +3,5 @@ For developers it is possible to directly install IBM MQ on your development mac
 
 ### Debugging connection errors
 
-1. Through the MQ logging (in %ProgramData%\IBM\MQ\qmgrs\QM1\errors)
+1. Through the MQ logging (in `%ProgramData%\IBM\MQ\qmgrs\QM1\errors`)
 
