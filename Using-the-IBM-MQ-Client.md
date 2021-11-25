@@ -7,4 +7,3 @@ The IBM MQ client is a wrapper library around the IBMMQDotNetClient library and 
 3. Configure the SSL Cipher suites
 ### Setup the connection
 
-## Handling unmanaged connections
