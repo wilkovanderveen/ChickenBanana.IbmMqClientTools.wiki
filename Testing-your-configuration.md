@@ -6,7 +6,10 @@ For developers it is possible to directly install IBM MQ on your development mac
 1. Through the MQ logging (in `%ProgramData%\IBM\MQ\qmgrs\QM1\errors`)
 
 ### Debugging SSL Issues
+
+Using the `AMQSSSLC` ssl connection test application you can check if your SSL setup is correct. The example below is trying to connect to the queue manager `QM` (-m QM1) using the connection `DEV.APP.SVRCONN` on server `localhost` with the keyrepository located in `C:\ProgramData\IBM\MQ\qmgrs\QM1\ssl\key` using the SSL certificate with label `ibmwebspheremq` and a cipherspec `TLS_RSA_WITH_AES_128_CBC_SHA256`  
 ```cmd
 AMQSSSLC -m QM1 -c DEV.APP.SVRCONN -x localhost -k "C:\ProgramData\IBM\MQ\qmgrs\QM1\ssl\key" -l ibmwebspheremq -s TLS_RSA_WITH_AES_128_CBC_SHA256
 ```
+
 
