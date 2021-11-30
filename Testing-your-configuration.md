@@ -12,7 +12,7 @@ Using the `AMQSSSLC` ssl connection test application you can check if your SSL s
 AMQSSSLC -m QM1 -c DEV.APP.SVRCONN -x localhost -k "C:\ProgramData\IBM\MQ\qmgrs\QM1\ssl\key" -l ibmwebspheremq -s TLS_RSA_WITH_AES_128_CBC_SHA256
 ```
 
-If the output looks like below, you have correctly configured SSL on your MQ Client
+If the output looks like below, and you do not have errors in your MQ error folder, you have correctly configured SSL on your MQ Client
 
 ```
 Sample AMQSSSLC start
